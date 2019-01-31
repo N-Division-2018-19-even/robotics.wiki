@@ -1,26 +1,46 @@
 Questions. Clients objective.
 
-1.What should the bot do?|The bot should pick and drop the desired product.
+1.What should the bot do?
 
-2.How should the bot be able to use?|The bot should be easy and human interactive.
+Ans:The bot should pick and drop the desired product.
 
-3.Is the bot mobile?|The bot should be mobile and easy to carry.
+2.How should the bot be able to use?
 
-4.What is the source of the bot?|The source of the bot is battery.
+Ans:The bot should be easy and human interactive.
+
+3.Is the bot mobile?
+
+Ans:The bot should be mobile and easy to carry.
+
+4.What is the source of the bot?
+
+Ans:The source of the bot is battery.
 
 Identify constraints. 
 
-1.What is the size of the bot?|The size should be (30*20)cms.
+1.What is the size of the bot?
 
-2.What should be the weight of the bot?|The weight should be less than 3kgs.
+Ans:The size should be (30*20)cms.
 
-3.What should be the cost of the bot?|The cost should not exceed RS 4000.
+2.What should be the weight of the bot?
 
-4.What should be the environment the bot should work?|The bot should be able to work on hard roads and tough terrains.
+Ans:The weight should be less than 3kgs.
 
-5.What should be the distance at which the bot should be handled?|The area of use should be 2mtr to 3mtrs.
+3.What should be the cost of the bot?
 
-6.Should the bot detect the obstacle,If yes upto what height the obstacle should be ignored?|The bot should move on obstacle if the size of obstacle is small.
+Ans:The cost should not exceed RS 4000.
+
+4.What should be the environment the bot should work?
+
+Ans:The bot should be able to work on hard roads and tough terrains.
+
+5.What should be the distance at which the bot should be handled?
+
+Ans:The area of use should be 2mtr to 3mtrs.
+
+6.Should the bot detect the obstacle,If yes upto what height the obstacle should be ignored?
+
+Ans:The bot should move on obstacle if the size of obstacle is small.
 
 Establish Functions.
 
