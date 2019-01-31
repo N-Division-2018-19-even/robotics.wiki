@@ -37,29 +37,29 @@ Establish Functions.
 
 6.The bot should beep as many as cycles it has completed.
 
-|Observation and lit survey                      |                                            |Requirements|
-
-1.The bot should detect the obstacle |                                                         IR SENSOR
-2.For the movement of the bot it should understand the gestures|                      ACCELEROMETER  AND GYROSCOPE SENSOR.
-3.For picking up and dropping the desired product,the weight of the deisred product should be less than 1kg.|WEIGHT SENSOR.
-4.The bot should sense the gesturs within the desired range ie 1mts to 2mts.|     SUPERSONIC SENSOR.
-5.Since the bot has to pick and place the product it has to be supplied with power supply.|BATTERY.
+|Observation and lit survey                                              |                Requirements                   |
+|------------------------------------------------------------------------|:---------------------------------------------:|
+|1.The bot should detect the obstacle                                    |                 IR SENSOR                     |
+|2.For the movement of the bot it should understand the gestures         |        ACCELEROMETER  AND GYROSCOPE SENSOR    |
+|3.For picking up and dropping the desired product,the weight of the 
+ deisred product should be less than 1kg.                                |                WEIGHT SENSOR                  |
+|4.The bot should sense the gesturs within the desired range ie 1mts to 
+ 2mts.                                                                   |              SUPERSONIC SENSOR                |
+|5.Since the bot has to pick and place the product it has to be supplied 
+ with power supply.                                                      |                   BATTERY                     |
 
 IDENTIFY CLIENTS OBJECTIVE
 
 PREPARING LIST OF DESIGN OBJECTIVES
 
-1. MAIN WORKING OF THE BOT.(PICK AND PLACE THE OBJECT)
-
-2.MOBILITY/PORTABILITY OF THE BOT.
-
-3.SHOULD BE USER FRIENDLY.
-
-4.THE SOURCE OF SUPPLY TO BOT IS THROUGH BATTERY.
-
-5.THE BOT SHOULD WEIGH LESS THAN 3KGS,AND COST LESS THAN RS 4OOO,AND IT SIZE SHOULD BE 30*20CMS.
-
-6.AREA OF OPERATION SHOULD BE LESS THAN 2MTS.
+|SI NO|                         OBJECTIVES                                                            |
+|-----|:---------------------------------------------------------------------------------------------:|
+|1    | MAIN WORKING OF THE BOT.(PICK AND PLACE THE OBJECT)                                           |
+|2    | MOBILITY/PORTABILITY OF THE BOT                                                               |
+|3    | SHOULD BE USER FRIENDLY                                                                       |
+|4    | THE SOURCE OF SUPPLY TO BOT IS THROUGH BATTERY                                                |
+|5    | THE BOT SHOULD WEIGH LESS THAN 3KGS,AND COST LESS THAN RS 4OOO,AND IT SIZE SHOULD BE 30*20CMS |
+|6    | AREA OF OPERATION SHOULD BE LESS THAN 2MTS                                                    |
 
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
