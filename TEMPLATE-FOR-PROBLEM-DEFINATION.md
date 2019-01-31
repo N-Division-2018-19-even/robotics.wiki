@@ -64,26 +64,29 @@ PREPARING LIST OF DESIGN OBJECTIVES
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
 
-|OBJECTIVE |  COST  |   FUNCTION  |   SIZE  |  WEIGHT  |
-|----------|:------:|:-----------:|:-------:|:--------:|        
-|COST      |   **   |    0        |    1    |    1     |
-|FUNCTION  |   1    |    **       |    1    |    1     |
-|SIZE      |   0    |    0        |    **   |    1     |
-|WEIGHT    |   0    |   0         |    0    |     **   |
+|OBJECTIVE    |  PORTABILITY  |   FUNCTION  |   SOURCE SUPPLY  |  EASY TO USE          |
+|-----------  |:-------------:|:-----------:|:----------------:|:---------------------:|                
+|PORTABILITY  |      **       |    0        |    0             |    1                  |
+|FUNCTION     |      1        |    **       |    0             |    1                  |
+|SOURCE SUPPLY|     1         |    1        |    **            |    1                  |
+|EASY TO USE  |   0           |   0         |    0             |     **                |
 
 
 RANK 
 
-1.FUNCTION. 
+1.SOURCE SUPPLY. 
 
-2.COST.
+2.FUNCTION.
 
-3.SIZE.
+3.PORTABILITY.
 
-4.WEIGHT.
+4.EASY TO USE.
 
 PROBLEM DEFINITION VERSION 1.1
 
-DESIGN A MACHINE WHICH HAS A FUNCTION TO PICK AND DROP A DESIRED PRODUCT,COSTS LESS THAN 4000,WHICH HAS A DIMENSION OF 30*20 CMS  WHICH IS EASY AND MOBILE/PORTABLE AND WEIGHS LESS THAN 3 KGS.
+**DESIGN A MACHINE WHICH HAS A FUNCTION TO PICK AND DROP A DESIRED PRODUCT,COSTS LESS ,WHICH HAS A DIMENSION   WHICH IS EASY AND MOBILE/PORTABLE AND WEIGHS LESS THAN 3 KGS.**
+
+IDENTIFY THE CONSTRAINTS
+
 
 
