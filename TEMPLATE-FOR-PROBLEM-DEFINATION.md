@@ -64,7 +64,7 @@ Establish Functions.
 |3.For picking up and dropping the desired product,the weight of the     |
 |  deisred product should be less than 1kg.                              |                WEIGHT SENSOR                  |
 |4.The bot should sense the gesturs within the desired range ie 1mts to  |
-|  2mts.                                                                 |              SUPERSONIC SENSOR                |
+|  2mts.                                                                 |                IR SENSOR                      |
 |5.Since the bot has to pick and place the product it has to be supplied |
 |  with power supply.                                                    |                   BATTERY                     |
 
