@@ -6,7 +6,7 @@ Questions Clients objective.
 Questions|Answers|Category
 -|-|-
 1.What is the use of this bot?|Gesture based robotics(It should pick and drop the given object) |Objective
-2.What is its total expense?|Cost of the robot should be around Rs.4000/-|Objective
+2.What is its total expense?|Cost of the robot should be around Rs.3000/-|Objective
 3.Who are the users of the bot?|The users are skilled labours. |Objective
 4.What features are expected?|It should be pick and drop the given object.|Objective
 5.What can be the sources of supply of electricity?|Electric supply must be both AC and DC. |Objective
@@ -16,7 +16,7 @@ Questions|Answers|Category
 9.what should be the weight of the bot?|Bot should weigh around 3 kg. |Constraints
 10.How should the robot interact with the user?|It should work by sensing the gestures given by the user |Function
 11.Should the bot be stationary or mobile?|The bot should be free to move around. |Function
-12.What other functions should bot perform?|1) The bot should notify the completion of assigned work. 2) The bot should indicate low charge. 3) The bot should indicate after fixing 10 nuts/bolts.| Function                           
+12.What other functions should bot perform?|1) The bot should notify the completion of assigned work. | Function                           
 13.How should the bot notify its functions?|It should indicate.|Function
 
 Establish Functions.
