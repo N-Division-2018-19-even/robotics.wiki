@@ -52,11 +52,11 @@ PREPARING LIST OF DESIGN OBJECTIVES
 
 |SI NO|                         OBJECTIVES                                                            |
 |-----|:---------------------------------------------------------------------------------------------:|
-|1    | MAIN WORKING OF THE BOT.(PICK AND PLACE THE OBJECT)gesture based robotics                     |
-|2    | MOBILITY/PORTABILITY OF THE BOT                                                               |
+|1    | PICK AND PLACE THE OBJECT OVER A SPECIFIED RANGE                     |
+|2    | MOBILITY OF THE BOT                                                               |
 |3    | SHOULD BE USER FRIENDLY                                                                       |
-|4    | THE SOURCE OF SUPPLY TO BOT IS THROUGH BATTERY                                                |
-|5    | THE BOT SHOULD WEIGH LESS THAN 3KGS,AND COST LESS THAN RS 4OOO,AND IT SIZE SHOULD BE 30*20CMS |
+|4    | THE SOURCE OF SUPPLY TO BOT IS THROUGH POWER                                                |
+|5    | IT IS USE BY THE SKILLED LABOURS |
 |6    | AREA OF OPERATION SHOULD BE LESS THAN 2MTS                                                    |
 
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
