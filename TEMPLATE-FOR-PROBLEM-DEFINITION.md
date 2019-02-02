@@ -13,11 +13,11 @@ Questions|Answers|Category
 6.What should be the size of the bot?|Dimensions of the robot should be 30cmX20cmX30cm .|Constraints
 7.What should be the range between the user and robot?|Range should be around 1 meter. |Constraints
 8.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
-9.what should be the weight of the bot?|Bot should weigh around 4 kg. |Constraints
+9.what should be the weight of the bot?|Bot should weigh around 3 kg. |Constraints
 10.How should the robot interact with the user?|It should work by sensing the gestures given by the user |Function
 11.Should the bot be stationary or mobile?|The bot should be free to move around. |Function
 12.What other functions should bot perform?|1) The bot should notify the completion of assigned work. 2) The bot should indicate low charge. 3) The bot should indicate after fixing 10 nuts/bolts.| Function                           
-13.How should the bot notify its functions?|It should indicate.|
+13.How should the bot notify its functions?|It should indicate.|Function
 
 Establish Functions.
 
@@ -29,8 +29,8 @@ Establish Functions.
 3.It should detect the obstacle and change its course/direction when obstacle blocks it way.
 
 4.The bot should move in hard terrain and it should withstand deformations.
-The
-5.It should detect the dimension of the object.  
+
+5.It should detect the dimension of the object. 
 
 
 |Observation and lit survey                                              |                Requirements                   |
