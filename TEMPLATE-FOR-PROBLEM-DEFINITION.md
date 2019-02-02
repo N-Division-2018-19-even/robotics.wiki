@@ -32,6 +32,8 @@ Establish Functions.
 
 5.It should detect the dimension of the object. 
 
+6.The bot should be free to move around.
+
 
 |Observation and lit survey                                              |                Requirements                   |
 |------------------------------------------------------------------------|:---------------------------------------------:|
