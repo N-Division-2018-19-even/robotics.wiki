@@ -66,19 +66,19 @@ PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 |---------------|:-------------:|:-----------:|:----------------:|:---------------------:|                
 | INTERACTIVE   |      0        |    1        |    **            |    0                  |
 | USER FRIENDLY |      1        |    0        |    1             |    **                 |
-|  APPEARANCE   |      0        |    **       |    0             |    1
+|  APPEARANCE   |      0        |    **       |    0             |    0
 | RUGGED        |      **       |   1   |    1             |     1                |
 
 
 RANK 
 
-1.BATTERY. 
+1.RUGGED 
 
-2.FUNCTION.
+2.USER FRIENDLY
 
-3.PORTABILITY.
+3.INTERACTIVE
 
-4.EASY TO USE.
+4.APPEARANCE
 
 PROBLEM DEFINITION VERSION 1.1
 
