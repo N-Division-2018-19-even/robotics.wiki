@@ -6,7 +6,7 @@ Questions Clients objective.
 Questions|Answers|Category
 -|-|-
 1.What is the use of this bot?|Gesture based robotics(It should pick and drop the given object) |Objective
-2.What is its total expense?|Cost of the robot should be around Rs.3000/-|Objective
+2.What is its total expense?|Cost of the robot should be around Rs.3000/-|Constraints
 3.Who are the users of the bot?|The users are skilled labours. |Objective
 4.What features are expected?|It should be pick and drop the given object.|Objective
 5.What can be the sources of supply of electricity?|Electric supply must be both AC and DC. |Objective
@@ -62,12 +62,12 @@ PREPARING LIST OF DESIGN OBJECTIVES
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
 
-|OBJECTIVE    |  PORTABILITY  |   FUNCTION  |   BATTERY        |  EASY TO USE          |
-|-----------  |:-------------:|:-----------:|:----------------:|:---------------------:|                
-|PORTABILITY  |      **       |    0        |    0             |    1                  |
-|FUNCTION     |      1        |    **       |    0             |    1                  |
-|BATTERY      |     1         |    1        |    **            |    1                  |
-|EASY TO USE  |   0           |   0         |    0             |     **                |
+|OBJECTIVE      |    RUGGED     |  APPEARANCE|   INTERACTIVE     |  USER FRIENDLY        |
+|---------------|:-------------:|:-----------:|:----------------:|:---------------------:|                
+| INTERACTIVE   |      0        |    1        |    **            |    0                  |
+| USER FRIENDLY |      1        |    0        |    1             |    **                 |
+|  APPEARANCE   |      0        |    **       |    0             |    1
+| RUGGED        |      **       |   1   |    1             |     1                |
 
 
 RANK 
