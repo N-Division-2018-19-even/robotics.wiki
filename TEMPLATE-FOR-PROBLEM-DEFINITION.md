@@ -15,7 +15,8 @@ Questions|Answers|Category
 10.How should the robot interact with the user?|It should work by sensing the gestures given by the user |Function
 11.Should the bot be stationary or mobile?|The bot should be free to move around. |Function
 12.What other functions should bot perform?|1) The bot should notify the completion of assigned work. 2) The bot should indicate low charge. 3) The bot should indicate after fixing 10 nuts/bolts.| Function                           
-13.How should the bot notify its functions?|It should indicate.|Function
+13.How should the bot notify its functions?|It should indicate.|
+
 Establish Functions.
 
 
