@@ -44,7 +44,7 @@ Establish Functions.
 |4.The bot should sense the gesturs within the desired range ie 1mts to  |
 |  2mts.                                                                 |                IR SENSOR                      |
 |5.Since the bot has to pick and place the product it has to be supplied |
-|  with power supply.                                                    |                   Battery                     |
+|  with power supply.                                                    |             Electric supply                   |
 
 IDENTIFY CLIENTS OBJECTIVE
 
