@@ -29,8 +29,8 @@ Establish Functions.
 3.It should detect the obstacle and change its course/direction when obstacle blocks it way.
 
 4.The bot should move in hard terrain and it should withstand deformations.
-
-5.The product weight should be less than 3kgs if it exceeds then it should notify.
+The
+5.It should detect the dimension of the object.  
 
 
 |Observation and lit survey                                              |                Requirements                   |
