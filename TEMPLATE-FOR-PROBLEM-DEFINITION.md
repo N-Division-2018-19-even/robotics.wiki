@@ -1,11 +1,11 @@
-gesture based robotics
+Gesture based robotics
 
 Questions Clients objective.
 
 ## Questions and Answers
 Questions|Answers|Category
 -|-|-
-1.What is the use of this bot?|gesture based robotics(It should pick and drop the given object) |Objective
+1.What is the use of this bot?|Gesture based robotics(It should pick and drop the given object) |Objective
 2.What is its total expense?|Cost of the robot should be around Rs.4000/-|Objective
 3.Who are the users of the bot?|The users are skilled labours. |Objective
 4.What features are expected?|It should be pick and drop the given object.|Objective
