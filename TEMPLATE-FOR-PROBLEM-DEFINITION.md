@@ -29,7 +29,6 @@ Establish Functions.
 
 5.The product weight should be less than 3kgs if it exceeds then it should notify.
 
-6.The bot should beep as many as cycles it has completed.
 
 |Observation and lit survey                                              |                Requirements                   |
 |------------------------------------------------------------------------|:---------------------------------------------:|
@@ -40,7 +39,7 @@ Establish Functions.
 |4.The bot should sense the gesturs within the desired range ie 1mts to  |
 |  2mts.                                                                 |                IR SENSOR                      |
 |5.Since the bot has to pick and place the product it has to be supplied |
-|  with power supply.                                                    |                   BATTERY                     |
+|  with power supply.                                                    |                   Battery                     |
 
 IDENTIFY CLIENTS OBJECTIVE
 
@@ -48,7 +47,7 @@ PREPARING LIST OF DESIGN OBJECTIVES
 
 |SI NO|                         OBJECTIVES                                                            |
 |-----|:---------------------------------------------------------------------------------------------:|
-|1    | MAIN WORKING OF THE BOT.(PICK AND PLACE THE OBJECT)                                           |
+|1    | MAIN WORKING OF THE BOT.(PICK AND PLACE THE OBJECT)gesture based robotics                     |
 |2    | MOBILITY/PORTABILITY OF THE BOT                                                               |
 |3    | SHOULD BE USER FRIENDLY                                                                       |
 |4    | THE SOURCE OF SUPPLY TO BOT IS THROUGH BATTERY                                                |
