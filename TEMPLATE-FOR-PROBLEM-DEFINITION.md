@@ -5,8 +5,8 @@ Questions Clients objective.
 ## Questions and Answers
 Questions|Answers|Category
 -|-|-
-1.What is the use of this bot?|It will be a rugged industrial bot used to fix the nuts and bolts. |Objective
-2.What is its total expense?|Cost of the robot should be around Rs.5000/-|Objective
+1.What is the use of this bot?|It should pick and drop the given object. |Objective
+2.What is its total expense?|Cost of the robot should be around Rs.4000/-|Objective
 3.Who are the users of the bot?|The users are skilled labours. |Objective
 4.What features are expected?|It should be pick and drop the given object.|Objective
 5.What can be the sources of supply of electricity?|Electric supply must be both AC and DC. |Objective
