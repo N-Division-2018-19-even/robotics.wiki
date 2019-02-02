@@ -1,47 +1,21 @@
 Questions. Clients objective.
 
-1.What should the bot do?
-
-Ans:The bot should pick and drop the desired product.
-
-2.How should the bot be able to use?
-
-Ans:The bot should be easy and human interactive.
-
-3.Is the bot mobile?
-
-Ans:The bot should be mobile and easy to carry.
-
-4.What is the source of the bot?
-
-Ans:The source of the bot is battery.
-
-Identify constraints. 
-
-1.What is the size of the bot?
-
-Ans:The size should be (30*20)cms.
-
-2.What should be the weight of the bot?
-
-Ans:The weight should be less than 3kgs.
-
-3.What should be the cost of the bot?
-
-Ans:The cost should not exceed RS 4000.
-
-4.What should be the environment the bot should work?
-
-Ans:The bot should be able to work on hard roads and tough terrains.
-
-5.What should be the distance at which the bot should be handled?
-
-Ans:The area of use should be 2mtr to 3mtrs.
-
-6.Should the bot detect the obstacle,If yes upto what height the obstacle should be ignored?
-
-Ans:The bot should move on obstacle if the size of obstacle is small.
-
+## Questions and Answers
+Questions|Answers|Category
+-|-|-
+1.What is the use of this bot?|It will be a rugged industrial bot used to fix the nuts and bolts. |Objective
+2.What is its total expense?|Cost of the robot should be around Rs.5000/-|Objective
+3.Who are the users of the bot?|The users are skilled labours. |Objective
+4.What features are expected?|It should be able to fix nuts of required sizes.|Objective
+5.What can be the sources of supply of electricity?|Electric supply must be both AC and DC. |Objective
+6.What should be the size of the bot?|Dimensions of the robot should be 30cmX20cmX30cm .|Constraints
+7.What should be the range between the user and robot?|Range should be around 1 meter. |Constraints
+8.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
+9.what should be the weight of the bot?|Bot should weigh around 4 kg. |Constraints
+10.How should the robot interact with the user?|It should work by sensing the gestures given by the user |Function
+11.Should the bot be stationary or mobile?|The bot should be free to move around. |Function
+12.What other functions should bot perform?|1) The bot should notify the completion of assigned work. 2) The bot should indicate low charge. 3) The bot should indicate after fixing 10 nuts/bolts.| Function                           
+13.How should the bot notify its functions?|It should indicate.|Function
 Establish Functions.
 
 
