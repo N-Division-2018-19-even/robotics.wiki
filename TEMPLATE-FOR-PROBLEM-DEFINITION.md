@@ -1,5 +1,6 @@
 gesture based robotics
-Questions. Clients objective.
+
+Questions Clients objective.
 
 ## Questions and Answers
 Questions|Answers|Category
