@@ -57,7 +57,7 @@ PREPARING LIST OF DESIGN OBJECTIVES
 |3    | SHOULD BE USER FRIENDLY                                                                       |
 |4    | THE SOURCE OF SUPPLY TO BOT IS THROUGH POWER                                                |
 |5    | IT IS USE BY THE SKILLED LABOURS |
-|6    |
+|6    | APPEARANCE SHOULD BE DYNAMIC|
 
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
