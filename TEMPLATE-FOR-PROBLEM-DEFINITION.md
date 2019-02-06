@@ -49,15 +49,17 @@ Establish Functions.
 IDENTIFY CLIENTS OBJECTIVE
 
 PREPARING LIST OF DESIGN OBJECTIVES
+ OBJECTIVES 
 
-|SI NO|                         OBJECTIVES                                                            |
-|-----|:---------------------------------------------------------------------------------------------:|
-|1    | PICK AND PLACE THE OBJECT OVER A SPECIFIED RANGE                     |
-|2    | MOBILITY OF THE BOT                                                               |
-|3    | SHOULD BE USER FRIENDLY                                                                       |
-|4    | THE SOURCE OF SUPPLY TO BOT IS THROUGH POWER                                                |
-|5    | IT IS USE BY THE SKILLED LABOURS |
-|6    | APPEARANCE SHOULD BE DYNAMIC|
+The bot should be rugged.
+
+The bot should be affordable.
+
+The bot should be user friendly.
+
+The bot should be compatible with battery.
+
+The bot should be portable/mobile.
 
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
@@ -104,7 +106,8 @@ ESTABLISH FUNCTIONS.
 2.NOTIFY WHEN TASK IS COMPLETED.
 3.MOVES IN THE GIVEN AREA OF CONSIDERATION.
 4.PICK AND PLACE THE OBJECT.
-5.
+5.THE BOT SHOULD DETECT THE OBSTACLES AND NOTIFY.
+
 PROBLEM DEFINITION VERSION 1.3
 
 **DESIGN A MACHINE WHICH WORKS ON BATTERY ,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY,COST OF MANUFACTURE SHOULD BE LESS THAN RS 4000,SIZE SHOULD BE 30 * 20 CMS AND IT SHOULD SENSE/DETECT OBSTACLES AND WEIGHS LESS THAN 3KG,DETECTS AND CHANGES ITS COURSE WHEN OBSTACLE IS TOO BIG.BEEPS WHEN TASK IS COMPLETED,AND MOVES IN THE GIVEN AREA OF CONSIDERATION.**
