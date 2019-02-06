@@ -61,6 +61,8 @@ The bot should be compatible with battery.
 
 The bot should be portable/mobile.
 
+The bot should be good in appearance.
+
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
 
